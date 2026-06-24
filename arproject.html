@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="ARVR Logo"></a>
+    </div>
+
+    <ul>
+        <li class="active"><a href="admin.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="arproject.html"><i class="fas fa-vr-cardboard"></i> AR Projects</a></li>
+        <li><a href="vrproject.html"><i class="fas fa-cube"></i> VR Projects</a></li>
+        <li><a href="clients.html"><i class="fas fa-users"></i> Clients</a></li>
+        <li><a href="developer.html"><i class="fas fa-code"></i> Developers</a></li>
+        <li><a href="setting.html"><i class="fas fa-cog"></i> Settings</a></li>
+        <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+<div class="topbar">
+    <h2>Admin AR / VR Control Panel</h2>
+
+    <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+</div>
+
+<div class="vr-hero">
+    <h1>Virtual Reality Projects</h1>
+    <p>Manage and monitor all immersive VR experiences, simulations, and training environments in one place.</p>
+
+    <a href="404.html"><button class="vr-btn">
+        <i class="fas fa-plus"></i> Create New VR Project
+    </button></a>
+</div>
+
+<div class="vr-table-section">
+
+    <h3 class="vr-title">VR Project List</h3>
+
+    <table class="vr-table">
+        <thead>
+            <tr>
+                <th>Project ID</th>
+                <th>Project Name</th>
+                <th>Client</th>
+                <th>Status</th>
+                <th>Progress</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>VR-001</td>
+                <td>Virtual Training Simulator</td>
+                <td>MediTech</td>
+                <td><span class="vr-status live">Live</span></td>
+                <td>90%</td>
+            </tr>
+
+            <tr>
+                <td>VR-002</td>
+                <td>Immersive Classroom</td>
+                <td>EduWorld</td>
+                <td><span class="vr-status dev">Development</span></td>
+                <td>65%</td>
+            </tr>
+
+            <tr>
+                <td>VR-003</td>
+                <td>VR Shopping Experience</td>
+                <td>RetailX</td>
+                <td><span class="vr-status test">Testing</span></td>
+                <td>40%</td>
+            </tr>
+
+            <tr>
+                <td>VR-004</td>
+                <td>Space Exploration VR</td>
+                <td>NASA Sim</td>
+                <td><span class="vr-status live">Live</span></td>
+                <td>100%</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

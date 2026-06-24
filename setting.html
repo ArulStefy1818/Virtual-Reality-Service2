@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="ARVR Logo"></a>
+    </div>
+
+    <ul>
+        <li class="active"><a href="admin.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="arproject.html"><i class="fas fa-vr-cardboard"></i> AR Projects</a></li>
+        <li><a href="vrproject.html"><i class="fas fa-cube"></i> VR Projects</a></li>
+        <li><a href="clients.html"><i class="fas fa-users"></i> Clients</a></li>
+        <li><a href="developer.html"><i class="fas fa-code"></i> Developers</a></li>
+        <li><a href="setting.html"><i class="fas fa-cog"></i> Settings</a></li>
+        <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+<div class="topbar">
+    <h2>Admin AR / VR Control Panel</h2>
+
+    <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+</div>
+
+<div class="settings-hero">
+
+    <h1>Account Settings</h1>
+    <p>Manage your profile, security, and dashboard preferences in one place.</p>
+
+    <button class="settings-btn">
+        <i class="fas fa-save"></i> Save Changes
+    </button>
+
+</div>
+
+<div class="settings-profile">
+
+    <h2 class="settings-title">Profile Information</h2>
+
+    <div class="settings-grid">
+
+        <div class="settings-field">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div class="settings-field">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+        </div>
+
+        <div class="settings-field">
+            <label>Phone</label>
+            <input type="text" placeholder="Enter phone number">
+        </div>
+
+        <div class="settings-field">
+            <label>Role</label>
+            <input type="text" value="Admin" disabled>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="settings-stats">
+
+    <div class="settings-card">
+        <i class="fas fa-user-shield"></i>
+        <h3>Secure</h3>
+        <p>Account Protection Active</p>
+    </div>
+
+    <div class="settings-card">
+        <i class="fas fa-cloud"></i>
+        <h3>Synced</h3>
+        <p>Data Backup Enabled</p>
+    </div>
+
+    <div class="settings-card">
+        <i class="fas fa-bolt"></i>
+        <h3>Fast</h3>
+        <p>Optimized Performance</p>
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

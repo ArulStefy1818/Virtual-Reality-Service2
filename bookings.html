@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-wrapper">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <a href="customer.html">
+                <img src="Stackly-logo-Blue.webp" alt="Logo">
+            </a>
+            <h2>AR/VR Hub</h2>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li class="active">
+                <a href="customer.html">
+                    <i class="fas fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="vrexp.html">
+                    <i class="fas fa-vr-cardboard"></i>
+                    <span>VR Experiences</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="arpro.html">
+                    <i class="fas fa-cube"></i>
+                    <span>AR Projects</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="3dmodel.html">
+                    <i class="fas fa-glasses"></i>
+                    <span>3D Models</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="bookings.html">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Bookings</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fas fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html">
+                    <i class="fas fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    
+
+        </header>
+
+        <div class="content-area">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h1 class="dashboard-title">
+                Customer Dashboard
+            </h1>
+
+            <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+        </header>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="banner-content">
+            <h2>My Bookings</h2>
+            <p>
+                Manage your AR/VR session bookings, track schedules,
+                view booking history and upcoming experiences.
+            </p>
+        </div>
+    </section>
+
+    <!-- BOOKING STATS -->
+    <section class="booking-stats">
+
+        <div class="booking-stat-card">
+            <i class="fas fa-calendar-check"></i>
+            <h3>12</h3>
+            <p>Total Bookings</p>
+        </div>
+
+        <div class="booking-stat-card">
+            <i class="fas fa-clock"></i>
+            <h3>04</h3>
+            <p>Upcoming Sessions</p>
+        </div>
+
+        <div class="booking-stat-card">
+            <i class="fas fa-check-circle"></i>
+            <h3>07</h3>
+            <p>Completed</p>
+        </div>
+
+        <div class="booking-stat-card">
+            <i class="fas fa-spinner"></i>
+            <h3>01</h3>
+            <p>Pending</p>
+        </div>
+
+    </section>
+
+    <!-- UPCOMING BOOKINGS -->
+
+    <section class="booking-section">
+
+        <div class="section-header">
+            <h2>Upcoming Bookings</h2>
+        </div>
+
+        <div class="booking-grid">
+
+            <div class="booking-card">
+                <div class="booking-top">
+                    <span class="status confirmed">
+                        Confirmed
+                    </span>
+                </div>
+
+                <h3>VR Space Adventure</h3>
+
+                <p>
+                    Immersive virtual reality journey through space.
+                </p>
+
+                <div class="booking-info">
+                    <span>
+                        <i class="fas fa-calendar"></i>
+                        15 July 2026
+                    </span>
+
+                    <span>
+                        <i class="fas fa-clock"></i>
+                        10:00 AM
+                    </span>
+                </div>
+
+                <a href="404.html"><button class="booking-btn">
+                    Join Session
+                </button></a>
+            </div>
+
+            <div class="booking-card">
+                <div class="booking-top">
+                    <span class="status pending">
+                        Pending
+                    </span>
+                </div>
+
+                <h3>AR Product Showcase</h3>
+
+                <p>
+                    Interactive augmented reality product experience.
+                </p>
+
+                <div class="booking-info">
+                    <span>
+                        <i class="fas fa-calendar"></i>
+                        18 July 2026
+                    </span>
+
+                    <span>
+                        <i class="fas fa-clock"></i>
+                        02:30 PM
+                    </span>
+                </div>
+
+                <a href="404.html"><button class="booking-btn">
+                    View Details
+                </button></a>
+            </div>
+
+            <div class="booking-card">
+                <div class="booking-top">
+                    <span class="status confirmed">
+                        Confirmed
+                    </span>
+                </div>
+
+                <h3>Virtual Training Program</h3>
+
+                <p>
+                    Professional VR training environment.
+                </p>
+
+                <div class="booking-info">
+                    <span>
+                        <i class="fas fa-calendar"></i>
+                        21 July 2026
+                    </span>
+
+                    <span>
+                        <i class="fas fa-clock"></i>
+                        11:30 AM
+                    </span>
+                </div>
+
+                <a href="404.html"><button class="booking-btn">
+                    Join Session
+                </button></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BOOKING HISTORY -->
+
+    <section class="history-section">
+
+        <div class="section-header">
+            <h2>Booking History</h2>
+        </div>
+
+        <div class="history-table">
+
+            <div class="history-row">
+                <span>VR Museum Tour</span>
+                <span>05 Jul 2026</span>
+                <span class="completed">Completed</span>
+            </div>
+
+            <div class="history-row">
+                <span>AR Shopping Experience</span>
+                <span>28 Jun 2026</span>
+                <span class="completed">Completed</span>
+            </div>
+
+            <div class="history-row">
+                <span>3D Product Visualization</span>
+                <span>20 Jun 2026</span>
+                <span class="completed">Completed</span>
+            </div>
+
+            <div class="history-row">
+                <span>Virtual Campus Tour</span>
+                <span>12 Jun 2026</span>
+                <span class="completed">Completed</span>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<script src="customer.js"></script>
+
+</body>
+</html>

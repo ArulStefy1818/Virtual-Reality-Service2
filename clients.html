@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="ARVR Logo"></a>
+    </div>
+
+    <ul>
+        <li class="active"><a href="admin.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="arproject.html"><i class="fas fa-vr-cardboard"></i> AR Projects</a></li>
+        <li><a href="vrproject.html"><i class="fas fa-cube"></i> VR Projects</a></li>
+        <li><a href="clients.html"><i class="fas fa-users"></i> Clients</a></li>
+        <li><a href="developer.html"><i class="fas fa-code"></i> Developers</a></li>
+        <li><a href="setting.html"><i class="fas fa-cog"></i> Settings</a></li>
+        <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+<div class="topbar">
+    <h2>Admin AR / VR Control Panel</h2>
+
+    <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+</div>
+
+<div class="client-hero">
+    <h1>Our Clients</h1>
+    <p>Manage enterprise clients, track partnerships, and monitor AR/VR project collaborations in one place.</p>
+
+    <a href="404.html"><button class="client-btn">
+        <i class="fas fa-user-plus"></i> Add New Client
+    </button></a>
+</div>
+
+<div class="client-table-wrapper">
+
+    <h2 class="client-title">Client List</h2>
+
+    <table class="client-table">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Client Name</th>
+                <th>Email</th>
+                <th>Project Type</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>C-101</td>
+                <td>HomeSpace</td>
+                <td>contact@homespace.com</td>
+                <td>AR</td>
+                <td><span class="client-status active">Active</span></td>
+                <td><button class="client-action">View</button></td>
+            </tr>
+
+            <tr>
+                <td>C-102</td>
+                <td>MediTech</td>
+                <td>info@meditech.com</td>
+                <td>VR</td>
+                <td><span class="client-status active">Active</span></td>
+                <td><button class="client-action">View</button></td>
+            </tr>
+
+            <tr>
+                <td>C-103</td>
+                <td>EduWorld</td>
+                <td>support@eduworld.com</td>
+                <td>VR</td>
+                <td><span class="client-status pending">Pending</span></td>
+                <td><button class="client-action">View</button></td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<div class="client-activity">
+
+    <h2>Recent Client Activity</h2>
+
+    <div class="client-activity-list">
+
+        <div class="client-activity-item">
+            <i class="fas fa-user-check"></i>
+            <div>
+                <h4>New client onboarded</h4>
+                <p>HomeSpace joined AR platform</p>
+            </div>
+        </div>
+
+        <div class="client-activity-item">
+            <i class="fas fa-sync"></i>
+            <div>
+                <h4>Project updated</h4>
+                <p>MediTech VR training upgraded</p>
+            </div>
+        </div>
+
+        <div class="client-activity-item">
+            <i class="fas fa-star"></i>
+            <div>
+                <h4>Partnership renewed</h4>
+                <p>EduWorld contract extended</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

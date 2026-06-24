@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="ARVR Logo"></a>
+    </div>
+
+    <ul>
+        <li class="active"><a href="admin.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="arproject.html"><i class="fas fa-vr-cardboard"></i> AR Projects</a></li>
+        <li><a href="vrproject.html"><i class="fas fa-cube"></i> VR Projects</a></li>
+        <li><a href="clients.html"><i class="fas fa-users"></i> Clients</a></li>
+        <li><a href="developer.html"><i class="fas fa-code"></i> Developers</a></li>
+        <li><a href="setting.html"><i class="fas fa-cog"></i> Settings</a></li>
+        <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+<div class="topbar">
+    <h2>Admin AR / VR Control Panel</h2>
+
+    <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+</div>
+
+<div class="dev-hero">
+    <h1>Developer Team</h1>
+    <p>Manage AR/VR developers, assign tasks, and monitor project contributions in real time.</p>
+
+    <a href="404.html"><button class="dev-btn">
+        <i class="fas fa-user-plus"></i> Add New Developer
+    </button></a>
+</div>
+
+<div class="dev-team-wrapper">
+
+    <h2 class="dev-section-title">Team Members</h2>
+
+    <div class="dev-team-grid">
+
+        <div class="dev-team-card">
+            <img src="team-1.webp" alt="">
+            <h3>Arjun Kumar</h3>
+            <p>AR Developer</p>
+            <span class="dev-tag">React / Three.js</span>
+        </div>
+
+        <div class="dev-team-card">
+            <img src="team-2.webp" alt="">
+            <h3>Meera S</h3>
+            <p>VR Engineer</p>
+            <span class="dev-tag">Unity / C#</span>
+        </div>
+
+        <div class="dev-team-card">
+            <img src="team-3.webp" alt="">
+            <h3>Rahul D</h3>
+            <p>Backend Dev</p>
+            <span class="dev-tag">Node.js / API</span>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="dev-table-wrapper">
+
+    <h2 class="dev-section-title">Recent Contributions</h2>
+
+    <table class="dev-table">
+
+        <thead>
+            <tr>
+                <th>Developer</th>
+                <th>Project</th>
+                <th>Task</th>
+                <th>Status</th>
+                <th>Hours</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Arjun Kumar</td>
+                <td>AR Shopping</td>
+                <td>UI Integration</td>
+                <td><span class="dev-status done">Done</span></td>
+                <td>6h</td>
+            </tr>
+
+            <tr>
+                <td>Meera S</td>
+                <td>VR Training</td>
+                <td>Scene Optimization</td>
+                <td><span class="dev-status progress">In Progress</span></td>
+                <td>4h</td>
+            </tr>
+
+            <tr>
+                <td>Rahul D</td>
+                <td>Backend API</td>
+                <td>Auth System</td>
+                <td><span class="dev-status pending">Pending</span></td>
+                <td>3h</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

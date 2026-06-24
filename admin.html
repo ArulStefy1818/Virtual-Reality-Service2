@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <div class="logo">
+        <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="ARVR Logo"></a>
+    </div>
+
+    <ul>
+        <li class="active"><a href="admin.html"><i class="fas fa-chart-line"></i> Dashboard</a></li>
+        <li><a href="arproject.html"><i class="fas fa-vr-cardboard"></i> AR Projects</a></li>
+        <li><a href="vrproject.html"><i class="fas fa-cube"></i> VR Projects</a></li>
+        <li><a href="clients.html"><i class="fas fa-users"></i> Clients</a></li>
+        <li><a href="developer.html"><i class="fas fa-code"></i> Developers</a></li>
+        <li><a href="setting.html"><i class="fas fa-cog"></i> Settings</a></li>
+        <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+    <!-- TOPBAR -->
+<div class="topbar">
+    <h2> Admin AR / VR Control Panel</h2>
+
+    <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+</div>
+
+    <!-- HERO WELCOME -->
+    <div class="hero">
+        <h1>Welcome to AR/VR Studio Dashboard</h1>
+        <p>Manage immersive experiences, virtual environments, and augmented reality projects in real time.</p>
+    </div>
+
+    <!-- STATS CARDS -->
+    <div class="cards">
+
+        <div class="card">
+            <i class="fas fa-vr-cardboard"></i>
+            <h3>142</h3>
+            <p>Active VR Projects</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>98</h3>
+            <p>AR Applications</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-users"></i>
+            <h3>320</h3>
+            <p>Enterprise Clients</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-globe"></i>
+            <h3>56</h3>
+            <p>Live Experiences</p>
+        </div>
+
+    </div>
+
+    <!-- AR/VR EXPERIENCES -->
+    <div class="table-section">
+
+        <div class="section-header">
+            <h3>Latest AR/VR Experiences</h3>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Project</th>
+                    <th>Type</th>
+                    <th>Client</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>#AR501</td>
+                    <td>Virtual Furniture Preview</td>
+                    <td>AR</td>
+                    <td>HomeSpace</td>
+                    <td><span class="success">Live</span></td>
+                </tr>
+
+                <tr>
+                    <td>#VR602</td>
+                    <td>VR Medical Training</td>
+                    <td>VR</td>
+                    <td>MediTech</td>
+                    <td><span class="pending">Testing</span></td>
+                </tr>
+
+                <tr>
+                    <td>#AR703</td>
+                    <td>AR Shopping Experience</td>
+                    <td>AR</td>
+                    <td>RetailX</td>
+                    <td><span class="success">Live</span></td>
+                </tr>
+
+                <tr>
+                    <td>#VR804</td>
+                    <td>Immersive Classroom</td>
+                    <td>VR</td>
+                    <td>EduWorld</td>
+                    <td><span class="pending">Development</span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <!-- ACTIVITY LOG -->
+    <div class="table-section">
+
+        <div class="section-header">
+            <h3>System Activity</h3>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Activity</th>
+                    <th>Module</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>23 Jun 2026</td>
+                    <td>New VR environment deployed</td>
+                    <td>VR Engine</td>
+                    <td><span class="success">Completed</span></td>
+                </tr>
+
+                <tr>
+                    <td>22 Jun 2026</td>
+                    <td>AR tracking update released</td>
+                    <td>AR Core</td>
+                    <td><span class="success">Updated</span></td>
+                </tr>
+
+                <tr>
+                    <td>21 Jun 2026</td>
+                    <td>Client demo scheduled</td>
+                    <td>Operations</td>
+                    <td><span class="pending">Upcoming</span></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

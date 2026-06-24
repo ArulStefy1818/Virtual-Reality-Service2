@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup | Stackly</title>
+
+<link rel="stylesheet" href="login.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <!-- Left Side -->
+    <div class="auth-left">
+
+        <a href="index.html" class="logo">
+            <img src="Stackly-logo-Blue.webp" alt="Logo">
+        </a>
+
+        <h1>Welcome To Stackly</h1>
+
+        <p>
+            Access immersive AR & VR experiences, manage projects,
+            and explore next-generation digital solutions.
+        </p>
+
+        <a href="index.html" class="home-btn">
+            <i class="fas fa-arrow-left"></i>
+            Back To Home
+        </a>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="auth-right">
+
+        <div class="tabs">
+            <button class="tab-btn active" id="loginBtn">Login</button>
+            <button class="tab-btn" id="signupBtn">Sign Up</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form class="form-box active" id="loginForm">
+
+            <h2>Login Account</h2>
+
+            <div class="input-group">
+    <label>Role</label>
+
+    <div class="custom-dropdown">
+        <div class="dropdown-selected">
+            Select Role
+            <i class="fas fa-chevron-down"></i>
+        </div>
+
+        <ul class="dropdown-menu">
+            <li data-value="admin">Admin</li>
+            <li data-value="customer">Customer</li>
+        </ul>
+
+        <input type="hidden" name="role" id="loginRole" required>
+    </div>
+</div>
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="loginPass" placeholder="Enter Password">
+                    <i class="fas fa-eye toggle-password"></i>
+                </div>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox">
+                    Remember Me
+                </label>
+
+                <a href="404.html">
+                    Forgot Password?
+                </a>
+            </div>
+
+            <button type="submit" class="btn">
+                Login
+            </button>
+
+            <p class="switch-text">
+                Don't have an account?
+                <span id="showSignup">Sign Up</span>
+            </p>
+
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form class="form-box" id="signupForm">
+
+            <h2>Create Account</h2>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter Full Name">
+            </div>
+
+            <div class="input-group">
+                <label>Role</label>
+                <div class="custom-dropdown">
+        <div class="dropdown-selected">
+            Select Role
+            <i class="fas fa-chevron-down"></i>
+        </div>
+
+        <ul class="dropdown-menu">
+            <li data-value="admin">Admin</li>
+            <li data-value="customer">Customer</li>
+        </ul>
+
+        <input type="hidden" name="role" id="signupRole" required>
+    </div>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="signupPass" placeholder="Create Password">
+                    <i class="fas fa-eye toggle-password"></i>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+
+                <div class="password-box">
+                    <input type="password" id="confirmPass" placeholder="Confirm Password">
+                    <i class="fas fa-eye toggle-password"></i>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">
+                Create Account
+            </button>
+
+            <p class="switch-text">
+                Already have an account?
+                <span id="showLogin">Login</span>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Customer Dashboard</title>
+
+<link rel="stylesheet" href="customer.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-wrapper">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+            <a href="customer.html">
+                <img src="Stackly-logo-Blue.webp" alt="Logo">
+            </a>
+            <h2>AR/VR Hub</h2>
+        </div>
+
+        <ul class="sidebar-menu">
+
+            <li class="active">
+                <a href="customer.html">
+                    <i class="fas fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="vrexp.html">
+                    <i class="fas fa-vr-cardboard"></i>
+                    <span>VR Experiences</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="arpro.html">
+                    <i class="fas fa-cube"></i>
+                    <span>AR Projects</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="3dmodel.html">
+                    <i class="fas fa-glasses"></i>
+                    <span>3D Models</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="bookings.html">
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Bookings</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fas fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html">
+                    <i class="fas fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    
+
+        </header>
+
+        <div class="content-area">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h1 class="dashboard-title">
+                Customer Dashboard
+            </h1>
+
+            <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <div class="user-details">
+                    <span id="userEmail"></span>
+                </div>
+            </div>
+        </header>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- PAGE HERO -->
+    <div class="welcome-card">
+        <h2>Augmented Reality Projects 🚀</h2>
+        <p>
+            Explore interactive AR solutions, product visualizations,
+            marketing campaigns, educational experiences, and immersive
+            mobile applications.
+        </p>
+    </div>
+
+    <!-- PROJECTS GRID -->
+
+    <div class="ar-project-grid">
+
+        <div class="ar-project-card">
+            <div class="project-content">
+                <h3>AR Product Viewer</h3>
+                <p>
+                    Visualize products in real-world environments using
+                    smartphone-based augmented reality.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+        <div class="ar-project-card">
+            <div class="project-content">
+                <h3>AR Interior Design</h3>
+                <p>
+                    Place furniture and decorations virtually inside
+                    rooms before purchasing.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+        <div class="ar-project-card">
+            <div class="project-content">
+                <h3>AR Marketing Campaign</h3>
+                <p>
+                    Interactive advertising experiences that engage
+                    customers through AR technology.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+        <div class="ar-project-card">
+             
+            <div class="project-content">
+                <h3>AR Education</h3>
+                <p>
+                    Interactive learning modules using 3D augmented
+                    reality content.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+        <div class="ar-project-card">
+             
+            <div class="project-content">
+                <h3>AR Navigation</h3>
+                <p>
+                    Real-time navigation with directional overlays
+                    and smart location guidance.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+        <div class="ar-project-card">
+             
+            <div class="project-content">
+                <h3>AR Shopping Experience</h3>
+                <p>
+                    Try products virtually before making purchase
+                    decisions online.
+                </p>
+                <a href="404.html"><button>View Project</button></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- PROJECT STATUS -->
+
+    <div class="section-title">
+        <h2>Project Status</h2>
+    </div>
+
+    <div class="status-grid">
+
+        <div class="status-card">
+            <i class="fas fa-check-circle"></i>
+            <h3>15</h3>
+            <p>Completed Projects</p>
+        </div>
+
+        <div class="status-card">
+            <i class="fas fa-spinner"></i>
+            <h3>08</h3>
+            <p>In Progress</p>
+        </div>
+
+        <div class="status-card">
+            <i class="fas fa-clock"></i>
+            <h3>05</h3>
+            <p>Pending Review</p>
+        </div>
+
+        <div class="status-card">
+            <i class="fas fa-users"></i>
+            <h3>25</h3>
+            <p>Active Clients</p>
+        </div>
+
+    </div>
+
+    <!-- RECENT ACTIVITY -->
+
+    <div class="section-title">
+        <h2>Recent Activity</h2>
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+            <i class="fas fa-cube"></i>
+            <div>
+                <h4>New AR Product Demo Added</h4>
+                <span>2 Hours Ago</span>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <i class="fas fa-mobile-screen"></i>
+            <div>
+                <h4>Mobile AR App Updated</h4>
+                <span>Yesterday</span>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <div>
+                <h4>3D Asset Uploaded</h4>
+                <span>2 Days Ago</span>
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+
+
+<script src="customer.js"></script>
+
+</body>
+</html>
